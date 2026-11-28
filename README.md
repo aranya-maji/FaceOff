@@ -343,10 +343,6 @@ Out of scope for now: user accounts, multiple simultaneous tournaments, cloud mo
  
 Contributions, ideas and bug reports are welcome. Open an issue to discuss a change, keep game logic in code (models only generate text or JSON), and add tests for any scoring, bracket or notes logic you touch.
  
-## 📄 License
- 
-Add a `LICENSE` file to choose a license for this project.
- 
 ## 🙏 Acknowledgments
  
 Built with [Ollama](https://ollama.com), [ASP.NET Core](https://dotnet.microsoft.com/apps/aspnet), [SignalR](https://learn.microsoft.com/aspnet/core/signalr), [React](https://react.dev), [Vite](https://vitejs.dev) and [Tailwind CSS](https://tailwindcss.com).
