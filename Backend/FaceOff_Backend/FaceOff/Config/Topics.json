@@ -1,0 +1,14 @@
+{
+  "topics": [
+    {
+      "name": "Rap battle",
+      "description": "Write a rap with rhymes. Original lines only, no repeating a line.",
+      "maxWords": 150
+    },
+    {
+      "name": "Discussion",
+      "description": "This is a discussion. Both players discuss the pros and cons. Judges decide based on good arguments. If no topic is provided in global stipulation, then the discussion can be done on any topic.",
+      "maxWords": 200
+    }
+  ]
+}

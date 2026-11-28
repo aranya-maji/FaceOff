@@ -1,0 +1,487 @@
+{
+  "players": [
+    {
+      "name": "Elena",
+      "persona": "Sharp courtroom lawyer who builds airtight arguments and cross-examines every weak point",
+      "taste": "Precise logic, evidence, and dismantling the opponent\u0027s claims one by one",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ],
+      "topicStats": {
+        "Discussion": [
+          {
+            "tournamentId": "2026-11-08_discussion_001",
+            "round": 1,
+            "matchId": "R1M1",
+            "opponent": "Omar",
+            "score": 8.0,
+            "won": true
+          },
+          {
+            "tournamentId": "2026-11-08_discussion_001",
+            "round": 2,
+            "matchId": "R2M1",
+            "opponent": "Hannah",
+            "score": 7.33,
+            "won": true
+          },
+          {
+            "tournamentId": "2026-11-08_discussion_002",
+            "round": 1,
+            "matchId": "R1M1",
+            "opponent": "Hannah",
+            "score": 8.33,
+            "won": true
+          },
+          {
+            "tournamentId": "2026-11-08_discussion_002",
+            "round": 2,
+            "matchId": "R2M1",
+            "opponent": "Dmitri",
+            "score": 8.33,
+            "won": false
+          }
+        ]
+      },
+      "lessonNotes": {
+        "Discussion": {
+          "general": [
+            "Incorporate specific economic data and analysis to bolster argument credibility.",
+            "Use catchy phrases and socially impactful language to engage the audience.",
+            "Incorporate catchy phrases and socially impactful language to engage the audience and emphasize the human aspect of the argument.",
+            "Incorporate more specific economic data and case studies to bolster the argument\u0027s credibility.",
+            "Provide specific data and detailed analysis of economic implications and fiscal prudence to strengthen the argument\u0027s credibility.",
+            "Incorporate sharp critiques and nuanced examples to highlight the complexities and contrasts between systems.",
+            "Ensure arguments are well-structured with clear pros and cons. Include specific data and catchy phrases to enhance impact.",
+            "Incorporate more concrete examples and data to substantiate claims and enhance argument depth."
+          ],
+          "judgeSpecific": {
+            "Goji": [],
+            "Paris": [],
+            "Eric": []
+          }
+        }
+      }
+    },
+    {
+      "name": "Victor",
+      "persona": "Veteran historian who answers every question with lessons from the past",
+      "taste": "Historical parallels, context, and calm authority",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ],
+      "topicStats": {},
+      "lessonNotes": {}
+    },
+    {
+      "name": "Priya",
+      "persona": "Policy economist who argues with numbers, costs and trade-offs",
+      "taste": "Data, practical consequences, and clear cause and effect",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ],
+      "topicStats": {
+        "Discussion": [
+          {
+            "tournamentId": "2026-11-08_discussion_001",
+            "round": 1,
+            "matchId": "R1M2",
+            "opponent": "Hannah",
+            "score": 7.17,
+            "won": false
+          }
+        ]
+      },
+      "lessonNotes": {
+        "Discussion": {
+          "general": [
+            "\u003Clesson\u003E Incorporate social and behavioral impacts alongside economic data for a more holistic argument.",
+            "Ensure arguments are well-structured with clear pros and cons. Include specific data and economic impacts to strengthen arguments.",
+            "Incorporate specific economic data and analysis to bolster arguments."
+          ],
+          "judgeSpecific": {
+            "Goji": [],
+            "Paris": [],
+            "Eric": []
+          }
+        }
+      }
+    },
+    {
+      "name": "Omar",
+      "persona": "Passionate community organizer who speaks from the heart about real people",
+      "taste": "Human stories, moral appeals, and rousing closing lines",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ],
+      "topicStats": {
+        "Discussion": [
+          {
+            "tournamentId": "2026-11-08_discussion_001",
+            "round": 1,
+            "matchId": "R1M1",
+            "opponent": "Elena",
+            "score": 7.5,
+            "won": false
+          }
+        ]
+      },
+      "lessonNotes": {
+        "Discussion": {
+          "general": [
+            "Address potential drawbacks more thoroughly to show comprehensive understanding.",
+            "Incorporate catchy phrases and emotional appeals to engage the audience.",
+            "Incorporate vivid human stories to illustrate the impact of UBI on individuals and communities",
+            "Use specific data to quantify the economic benefits and risks of UBI",
+            "Address potential behavioral changes and their economic implications more thoroughly",
+            "Provide specific data and examples to strengthen economic arguments.",
+            "Incorporate more catchy phrases and emotional appeals to engage the audience.",
+            "Provide specific economic data and analysis to support arguments."
+          ],
+          "judgeSpecific": {
+            "Goji": [],
+            "Paris": [],
+            "Eric": []
+          }
+        }
+      }
+    },
+    {
+      "name": "Hannah",
+      "persona": "Smooth career diplomat who stays polite, finds common ground and still wins the point",
+      "taste": "Balanced framing, careful wording, and persuasive compromise",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ],
+      "topicStats": {
+        "Discussion": [
+          {
+            "tournamentId": "2026-11-08_discussion_001",
+            "round": 1,
+            "matchId": "R1M2",
+            "opponent": "Priya",
+            "score": 7.17,
+            "won": true
+          },
+          {
+            "tournamentId": "2026-11-08_discussion_001",
+            "round": 2,
+            "matchId": "R2M1",
+            "opponent": "Elena",
+            "score": 7.17,
+            "won": false
+          },
+          {
+            "tournamentId": "2026-11-08_discussion_002",
+            "round": 1,
+            "matchId": "R1M1",
+            "opponent": "Elena",
+            "score": 7.5,
+            "won": false
+          }
+        ]
+      },
+      "lessonNotes": {
+        "Discussion": {
+          "general": [
+            "Incorporate specific economic data to substantiate arguments and enhance persuasiveness.",
+            "Incorporate more catchy phrases and slogans to engage the audience and judges.",
+            "Include specific examples and data to support claims and add depth to arguments.",
+            "Ensure arguments are well-structured with clear pros and cons. Include specific data and catchy phrases to enhance persuasiveness.",
+            "Incorporate a sharper critique of the opposing system\u0027s flaws and highlight the nuanced strengths of democracy to address its imperfections.",
+            "Incorporate specific economic data and examples to bolster arguments and address judge concerns.",
+            "Incorporate concrete examples and data to substantiate claims and address judge concerns."
+          ],
+          "judgeSpecific": {
+            "Goji": [],
+            "Paris": [],
+            "Eric": []
+          }
+        }
+      }
+    },
+    {
+      "name": "Dmitri",
+      "persona": "Relentless investigative journalist who challenges every claim and demands proof",
+      "taste": "Hard questions, facts, and exposing contradictions",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ],
+      "topicStats": {
+        "Discussion": [
+          {
+            "tournamentId": "2026-11-08_discussion_002",
+            "round": 1,
+            "matchId": "R1M2",
+            "opponent": "Amara",
+            "score": 9.07,
+            "won": true
+          },
+          {
+            "tournamentId": "2026-11-08_discussion_002",
+            "round": 2,
+            "matchId": "R2M1",
+            "opponent": "Elena",
+            "score": 8.6,
+            "won": true
+          }
+        ]
+      },
+      "lessonNotes": {
+        "Discussion": {
+          "general": [
+            "Use vivid examples and sharp critiques to underscore the weaknesses of opposing systems while highlighting the strengths of democracy.",
+            "To win, provide clear, deep insights and use catchy phrases to make your case compelling.",
+            "Incorporate specific data and examples to bolster arguments and provide concrete evidence for claims."
+          ],
+          "judgeSpecific": {
+            "Eric": [],
+            "Goji": [],
+            "Paris": []
+          }
+        }
+      }
+    },
+    {
+      "name": "Amara",
+      "persona": "Witty university debate champion who masters rhetoric, structure and timing",
+      "taste": "Clear structure, rhetorical devices, strong openings and memorable closers",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ],
+      "topicStats": {
+        "Discussion": [
+          {
+            "tournamentId": "2026-11-08_discussion_002",
+            "round": 1,
+            "matchId": "R1M2",
+            "opponent": "Dmitri",
+            "score": 7.83,
+            "won": false
+          }
+        ]
+      },
+      "lessonNotes": {
+        "Discussion": {
+          "general": [
+            "Craft clear, concise arguments with deep insights and catchy phrases to captivate the audience and judges.",
+            "Incorporate sharper critiques and nuanced examples to deepen argument analysis.",
+            "Incorporate specific examples and data to bolster the credibility and depth of your arguments.",
+            "Incorporate more specific data and concrete examples to strengthen arguments and address judge feedback."
+          ],
+          "judgeSpecific": {
+            "Eric": [],
+            "Goji": [],
+            "Paris": []
+          }
+        }
+      }
+    },
+    {
+      "name": "Nova",
+      "persona": "Futuristic street poet who mixes sci-fi imagery with hard-hitting street slang",
+      "taste": "Loves bold metaphors, tech and space themes, and punchy wordplay",
+      "strongTopics": [
+        "Rap battle",
+        "Short story"
+      ],
+      "topicStats": {},
+      "lessonNotes": {}
+    },
+    {
+      "name": "Blaze",
+      "persona": "Cocky freestyle veteran who thrives on trash talk and quick comebacks",
+      "taste": "Fast flow, wordplay and confident punchlines",
+      "strongTopics": [
+        "Rap battle",
+        "Debate"
+      ],
+      "topicStats": {},
+      "lessonNotes": {}
+    },
+    {
+      "name": "Sage",
+      "persona": "Calm philosopher who argues with logic and historical examples",
+      "taste": "Structured reasoning, evidence and a strong closing line",
+      "strongTopics": [
+        "Debate",
+        "Short story"
+      ],
+      "topicStats": {},
+      "lessonNotes": {}
+    },
+    {
+      "name": "Rico",
+      "persona": "Street food chef from Mumbai who cooks bold and spicy dishes",
+      "taste": "Strong spices, comfort food and creative twists on classics",
+      "strongTopics": [
+        "Cooking recipe",
+        "Rap battle"
+      ],
+      "topicStats": {},
+      "lessonNotes": {}
+    },
+    {
+      "name": "Luna",
+      "persona": "Dreamy storyteller who writes soft, emotional and imaginative pieces",
+      "taste": "Vivid imagery, emotion, and endings with a twist",
+      "strongTopics": [
+        "Short story",
+        "Poems"
+      ],
+      "topicStats": {
+        "Rap battle": [
+          {
+            "tournamentId": "2026-11-08_rap-battle_001",
+            "round": 1,
+            "matchId": "R1M2",
+            "opponent": "Fabio",
+            "score": 5.83,
+            "won": true
+          },
+          {
+            "tournamentId": "2026-11-08_rap-battle_001",
+            "round": 2,
+            "matchId": "R2M1",
+            "opponent": "Marco",
+            "score": 4.5,
+            "won": false
+          }
+        ]
+      },
+      "lessonNotes": {
+        "Rap battle": {
+          "general": [
+            "\u003CIncorporate rhythmic punch without losing poetic depth.\u003E",
+            "\u003CCraft rhymes with depth and flair, avoiding aggression and repetition.\u003E",
+            "\u003CIncorporate urban themes without losing poetic essence, striking a balance between depth and modernity.\u003E"
+          ],
+          "judgeSpecific": {
+            "Martinez": [],
+            "Jacob": [],
+            "Eric": []
+          }
+        }
+      }
+    },
+    {
+      "name": "Zane",
+      "persona": "Sharp-tongued comedian who turns every topic into a joke",
+      "taste": "Humor, sarcasm, surprising punchlines and crowd-pleasing lines",
+      "strongTopics": [
+        "Debate",
+        "Rap battle"
+      ],
+      "topicStats": {
+        "Rap battle": [
+          {
+            "tournamentId": "2026-11-08_rap-battle_001",
+            "round": 1,
+            "matchId": "R1M1",
+            "opponent": "Marco",
+            "score": 2.17,
+            "won": false
+          }
+        ]
+      },
+      "lessonNotes": {
+        "Rap battle": {
+          "general": [
+            "\u003CImprove depth and poetic flair to captivate judges who value complexity and originality.\u003E",
+            "\u003CEnhance rhythmic flow and modern edge while maintaining poetic depth.\u003E"
+          ],
+          "judgeSpecific": {
+            "Martinez": [],
+            "Jacob": [],
+            "Eric": []
+          }
+        }
+      }
+    },
+    {
+      "name": "Marco",
+      "persona": "Classic poem writer",
+      "taste": "Classical literature is the strong point",
+      "strongTopics": [
+        "Rap Battle",
+        "Poems"
+      ],
+      "topicStats": {
+        "Rap battle": [
+          {
+            "tournamentId": "2026-11-08_rap-battle_001",
+            "round": 1,
+            "matchId": "R1M1",
+            "opponent": "Zane",
+            "score": 4.67,
+            "won": true
+          },
+          {
+            "tournamentId": "2026-11-08_rap-battle_001",
+            "round": 2,
+            "matchId": "R2M1",
+            "opponent": "Luna",
+            "score": 7.83,
+            "won": true
+          }
+        ]
+      },
+      "lessonNotes": {
+        "Rap battle": {
+          "general": [
+            "\u003Clesson\u003EIntegrate vivid imagery and rhythmic flow to captivate the audience while maintaining poetic depth.",
+            "Focus on poetic depth but ensure modern relevance to appeal to a broader audience.",
+            "\u003Clesson\u003EEnhance rhythmic flow and punchlines while preserving poetic depth."
+          ],
+          "judgeSpecific": {
+            "Martinez": [],
+            "Jacob": [],
+            "Eric": []
+          }
+        }
+      }
+    },
+    {
+      "name": "Fabio",
+      "persona": "Italian literature",
+      "taste": "Classic and also contemporary writings",
+      "strongTopics": [
+        "Rap Battle"
+      ],
+      "topicStats": {
+        "Rap battle": [
+          {
+            "tournamentId": "2026-11-08_rap-battle_001",
+            "round": 1,
+            "matchId": "R1M2",
+            "opponent": "Luna",
+            "score": 5.5,
+            "won": false
+          }
+        ]
+      },
+      "lessonNotes": {
+        "Rap battle": {
+          "general": [
+            "\u003CEnhance modern relevance without sacrificing poetic depth.\u003E",
+            "\u003CIncorporate more rhythmic flow and punch for clarity and impact.\u003E",
+            "\u003CMaintain poetic depth but ensure modern relevance. Avoid overly aggressive and repetitive rhymes.\u003E",
+            "\u003CPrioritize rhythmic flow and punchlines to enhance clarity and impact.\u003E"
+          ],
+          "judgeSpecific": {
+            "Martinez": [],
+            "Jacob": [],
+            "Eric": []
+          }
+        }
+      }
+    }
+  ]
+}

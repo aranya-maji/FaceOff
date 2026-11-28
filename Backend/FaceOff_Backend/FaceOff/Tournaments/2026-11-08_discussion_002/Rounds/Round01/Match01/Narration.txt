@@ -1,0 +1,5 @@
+[MATCH_INTRO]
+Welcome to Round 1 of the Discussion Tournament, where Elena and Hannah will debate the merits and drawbacks of Democracy versus Dictatorship. Who will argue that democracy fosters freedom and prosperity, and who will contend that dictatorship ensures stability and order? Let the debate begin!
+
+[RESULT_NARRATION]
+Based on the aggregated values, Elena has been declared the winner of the discussion round with a score of 8.33, surpassing Hannah's score of 7.5. Congratulations to Elena on her victory!

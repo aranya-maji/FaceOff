@@ -1,0 +1,70 @@
+{
+  "id": "2026-11-08_rap-battle_001",
+  "createdAt": "2026-11-08T10:51:20.9404956+00:00",
+  "topic": "Rap battle",
+  "topicDescription": "Write a rap with rhymes. Original lines only, no repeating a line.",
+  "maxWords": 150,
+  "hostName": "Jose",
+  "globalStipulation": "",
+  "formatText": "Knockout",
+  "aggregation": "average",
+  "scale": 10,
+  "judges": [
+    {
+      "name": "Martinez",
+      "persona": "Classy and Poetic",
+      "taste": "Really likes deep phrases and alliterations"
+    },
+    {
+      "name": "Jacob",
+      "persona": "Young blood",
+      "taste": "Really likes rock and powerful words"
+    },
+    {
+      "name": "Eric",
+      "persona": "Simple living high thinking",
+      "taste": "Likes easy and simple phrases but with deep meanings"
+    }
+  ],
+  "players": [
+    {
+      "name": "Zane",
+      "persona": "Sharp-tongued comedian who turns every topic into a joke",
+      "taste": "Humor, sarcasm, surprising punchlines and crowd-pleasing lines",
+      "strongTopics": [
+        "Debate",
+        "Rap battle"
+      ]
+    },
+    {
+      "name": "Marco",
+      "persona": "Classic poem writer",
+      "taste": "Classical literature is the strong point",
+      "strongTopics": [
+        "Rap Battle",
+        "Poems"
+      ]
+    },
+    {
+      "name": "Fabio",
+      "persona": "Italian literature",
+      "taste": "Classic and also contemporary writings",
+      "strongTopics": [
+        "Rap Battle"
+      ]
+    },
+    {
+      "name": "Luna",
+      "persona": "Dreamy storyteller who writes soft, emotional and imaginative pieces",
+      "taste": "Vivid imagery, emotion, and endings with a twist",
+      "strongTopics": [
+        "Short story",
+        "Poems"
+      ]
+    }
+  ],
+  "roundStipulations": {
+    "1": "",
+    "2": ""
+  }
+}

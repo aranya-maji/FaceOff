@@ -1,0 +1,74 @@
+{
+  "matchId": "R1M2",
+  "round": 1,
+  "firstPlayer": "Priya",
+  "labelMapping": {
+    "entry1": "Hannah",
+    "entry2": "Priya"
+  },
+  "judges": [
+    {
+      "judge": "Goji",
+      "scores": {
+        "Hannah": {
+          "score": 7.5,
+          "reason": "Lacks catchy phrases and social relevance, though arguments are balanced."
+        },
+        "Priya": {
+          "score": 8.0,
+          "reason": "Balanced arguments but could use more socially impactful language."
+        }
+      }
+    },
+    {
+      "judge": "Paris",
+      "scores": {
+        "Hannah": {
+          "score": 6.5,
+          "reason": "Balanced argument but lacks specific data on fiscal implications and administrative costs."
+        },
+        "Priya": {
+          "score": 6.0,
+          "reason": "Provides specific data on cost burden but insufficiently addresses behavioral changes and economic risks."
+        }
+      }
+    },
+    {
+      "judge": "Eric",
+      "scores": {
+        "Hannah": {
+          "score": 7.5,
+          "reason": "Balanced view but needs deeper economic impact analysis."
+        },
+        "Priya": {
+          "score": 7.5,
+          "reason": "Clear pros and cons but lacks detailed economic implications."
+        }
+      }
+    }
+  ],
+  "aggregation": "average",
+  "aggregates": {
+    "Priya": 7.17,
+    "Hannah": 7.17
+  },
+  "tie": true,
+  "tieVotes": [
+    {
+      "judge": "Goji",
+      "winner": "Hannah",
+      "reason": "Entry 1 offers a more balanced view with clear pros and cons, and its arguments are more socially impactful and catchy, making it more memorable and shareable."
+    },
+    {
+      "judge": "Paris",
+      "winner": "Hannah",
+      "reason": "Entry 1 provides more specific data on administrative cost reduction and balanced argument on economic risks, aligning with scoring preferences."
+    },
+    {
+      "judge": "Eric",
+      "winner": "Hannah",
+      "reason": "Entry 1 offers a more balanced and nuanced analysis of UBI\u0027s economic impacts, addressing both opportunities and risks with greater depth."
+    }
+  ],
+  "winner": "Hannah"
+}

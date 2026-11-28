@@ -1,0 +1,58 @@
+{
+  "matchId": "R1M2",
+  "round": 1,
+  "firstPlayer": "Amara",
+  "labelMapping": {
+    "entry1": "Amara",
+    "entry2": "Dmitri"
+  },
+  "judges": [
+    {
+      "judge": "Eric",
+      "scores": {
+        "Amara": {
+          "score": 7.5,
+          "reason": "Balanced but lacks depth in exploring the nuances of democracy\u0027s challenges and dictatorship\u0027s allure."
+        },
+        "Dmitri": {
+          "score": 9.0,
+          "reason": "Deeply explores the complexities and contrasts, highlighting the resilience and inherent strengths of democracy."
+        }
+      }
+    },
+    {
+      "judge": "Goji",
+      "scores": {
+        "Amara": {
+          "score": 7.5,
+          "reason": "Solid arguments but lacks catchy phrases and social engagement."
+        },
+        "Dmitri": {
+          "score": 9.0,
+          "reason": "Engaging and socially relevant points with a clear message."
+        }
+      }
+    },
+    {
+      "judge": "Paris",
+      "scores": {
+        "Amara": {
+          "score": 8.5,
+          "reason": "Solid arguments but lacks sharp critique and nuanced examples."
+        },
+        "Dmitri": {
+          "score": 9.2,
+          "reason": "Effective balance of pros and cons with strong critique and examples."
+        }
+      }
+    }
+  ],
+  "aggregation": "average",
+  "aggregates": {
+    "Amara": 7.83,
+    "Dmitri": 9.07
+  },
+  "tie": false,
+  "tieVotes": [],
+  "winner": "Dmitri"
+}

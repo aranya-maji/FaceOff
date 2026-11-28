@@ -1,0 +1,5 @@
+[MATCH_INTRO]
+Round 2 features Elena and Dmitri debating "Democracy vs Dictatorship," where they will explore the merits and drawbacks of each system, challenging their opponent's views and advocating for their preferred form of governance.
+
+[RESULT_NARRATION]
+The code has determined Dmitri as the winner of the current match with an aggregated value of 8.6, surpassing Elena's score of 8.33. Dmitri advances to the next round of the Discussion tournament.

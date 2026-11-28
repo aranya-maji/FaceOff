@@ -1,0 +1,5 @@
+[MATCH_INTRO]
+In Round 2 of the Discussion Tournament, Elena faces off against Hannah. Each competitor will present their stance on a predetermined topic, engaging in a concise and compelling debate to impress our esteemed judges and audience. Prepare to witness the clash of ideas and the power of persuasive argumentation.
+
+[RESULT_NARRATION]
+Based on the aggregated values, Elena has been declared the winner of the discussion round with a score of 7.33, surpassing Hannah's score of 7.17. Congratulations to Elena on her victory!

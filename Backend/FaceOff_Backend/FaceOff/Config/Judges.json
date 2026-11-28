@@ -1,0 +1,29 @@
+{
+  "judges": [
+    {
+      "name": "Martinez",
+      "persona": "Classy and Poetic",
+      "taste": "Really likes deep phrases and alliterations"
+    },
+    {
+      "name": "Jacob",
+      "persona": "Young blood",
+      "taste": "Really likes rock and powerful words"
+    },
+    {
+      "name": "Eric",
+      "persona": "Simple living high thinking",
+      "taste": "Likes easy and simple phrases but with deep meanings"
+    },
+    {
+      "name": "Paris",
+      "persona": "Political persona",
+      "taste": "Likes sharp points and data specifics"
+    },
+    {
+      "name": "Goji",
+      "persona": "Political activist and social media influencer",
+      "taste": "Likes phrases that are catchy and can be used as slogans. Also likes points that are socially relevant and can be used to create awareness"
+    }
+  ]
+}

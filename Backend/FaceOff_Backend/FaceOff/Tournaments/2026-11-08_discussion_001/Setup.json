@@ -1,0 +1,71 @@
+{
+  "id": "2026-11-08_discussion_001",
+  "createdAt": "2026-11-08T10:33:38.9376545+00:00",
+  "topic": "Discussion",
+  "topicDescription": "This is a discussion. Both players discuss the pros and cons. Judges decide based on good arguments. If no topic is provided in global stipulation, then the debate can be done on any topic.",
+  "maxWords": 200,
+  "hostName": "Biju",
+  "globalStipulation": "",
+  "formatText": "Knockout",
+  "aggregation": "average",
+  "scale": 10,
+  "judges": [
+    {
+      "name": "Goji",
+      "persona": "Political activist and social media influencer",
+      "taste": "Likes phrases that are catchy and can be used as slogans. Also likes points that are socially relevant and can be used to create awareness"
+    },
+    {
+      "name": "Paris",
+      "persona": "Political persona",
+      "taste": "Likes sharp points and data specifics"
+    },
+    {
+      "name": "Eric",
+      "persona": "Simple living high thinking",
+      "taste": "Likes easy and simple phrases but with deep meanings"
+    }
+  ],
+  "players": [
+    {
+      "name": "Omar",
+      "persona": "Passionate community organizer who speaks from the heart about real people",
+      "taste": "Human stories, moral appeals, and rousing closing lines",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ]
+    },
+    {
+      "name": "Elena",
+      "persona": "Sharp courtroom lawyer who builds airtight arguments and cross-examines every weak point",
+      "taste": "Precise logic, evidence, and dismantling the opponent\u0027s claims one by one",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ]
+    },
+    {
+      "name": "Priya",
+      "persona": "Policy economist who argues with numbers, costs and trade-offs",
+      "taste": "Data, practical consequences, and clear cause and effect",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ]
+    },
+    {
+      "name": "Hannah",
+      "persona": "Smooth career diplomat who stays polite, finds common ground and still wins the point",
+      "taste": "Balanced framing, careful wording, and persuasive compromise",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ]
+    }
+  ],
+  "roundStipulations": {
+    "1": "",
+    "2": ""
+  }
+}

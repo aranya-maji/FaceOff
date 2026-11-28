@@ -1,0 +1,58 @@
+{
+  "matchId": "R2M1",
+  "round": 2,
+  "firstPlayer": "Elena",
+  "labelMapping": {
+    "entry1": "Dmitri",
+    "entry2": "Elena"
+  },
+  "judges": [
+    {
+      "judge": "Eric",
+      "scores": {
+        "Dmitri": {
+          "score": 9.5,
+          "reason": "Balanced and insightful, highlighting both strengths and weaknesses of each system with clarity."
+        },
+        "Elena": {
+          "score": 8.5,
+          "reason": "Clear and concise arguments, but lacks the depth and nuance of entry 1."
+        }
+      }
+    },
+    {
+      "judge": "Goji",
+      "scores": {
+        "Dmitri": {
+          "score": 8.5,
+          "reason": "Covers pros and cons effectively, uses catchy phrases like \u0027resilience and adaptability,\u0027 but lacks a memorable slogan."
+        },
+        "Elena": {
+          "score": 8.0,
+          "reason": "Balanced argument with clear pros and cons, uses socially relevant points and catchy phrases like \u0027long-term costs,\u0027 but slightly less engaging overall."
+        }
+      }
+    },
+    {
+      "judge": "Paris",
+      "scores": {
+        "Dmitri": {
+          "score": 7.8,
+          "reason": "Balanced view with specific pros and cons, but lacks concrete examples and data to support claims."
+        },
+        "Elena": {
+          "score": 8.5,
+          "reason": "Clear pros and cons, sharp critique, and nuanced examples, but still room for more specific data."
+        }
+      }
+    }
+  ],
+  "aggregation": "average",
+  "aggregates": {
+    "Elena": 8.33,
+    "Dmitri": 8.6
+  },
+  "tie": false,
+  "tieVotes": [],
+  "winner": "Dmitri"
+}

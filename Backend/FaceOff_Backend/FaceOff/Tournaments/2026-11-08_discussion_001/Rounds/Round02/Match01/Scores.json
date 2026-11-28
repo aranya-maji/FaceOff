@@ -1,0 +1,58 @@
+{
+  "matchId": "R2M1",
+  "round": 2,
+  "firstPlayer": "Elena",
+  "labelMapping": {
+    "entry1": "Hannah",
+    "entry2": "Elena"
+  },
+  "judges": [
+    {
+      "judge": "Goji",
+      "scores": {
+        "Hannah": {
+          "score": 7.5,
+          "reason": "Lacks catchy phrases and socially relevant language to enhance impact."
+        },
+        "Elena": {
+          "score": 8.5,
+          "reason": "Well-structured arguments with clear pros and cons, but could benefit from more catchy phrases."
+        }
+      }
+    },
+    {
+      "judge": "Paris",
+      "scores": {
+        "Hannah": {
+          "score": 6.5,
+          "reason": "Balanced argument but lacks specific economic data and analysis."
+        },
+        "Elena": {
+          "score": 6.5,
+          "reason": "Balanced argument but lacks specific economic data and analysis."
+        }
+      }
+    },
+    {
+      "judge": "Eric",
+      "scores": {
+        "Hannah": {
+          "score": 7.5,
+          "reason": "Balanced view with deep analysis on economic impacts, but lacks specific examples."
+        },
+        "Elena": {
+          "score": 7.0,
+          "reason": "Balanced view but needs deeper economic analysis and specific examples."
+        }
+      }
+    }
+  ],
+  "aggregation": "average",
+  "aggregates": {
+    "Elena": 7.33,
+    "Hannah": 7.17
+  },
+  "tie": false,
+  "tieVotes": [],
+  "winner": "Elena"
+}

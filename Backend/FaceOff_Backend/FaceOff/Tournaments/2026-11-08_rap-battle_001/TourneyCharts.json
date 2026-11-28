@@ -1,0 +1,259 @@
+{
+  "structure": "knockout",
+  "summary": "Players compete in head-to-head battles until only two finalists remain.",
+  "status": "Completed",
+  "champion": "Marco",
+  "rounds": [
+    {
+      "round": 1,
+      "stipulation": "",
+      "matches": [
+        {
+          "id": "R1M1",
+          "a": "Zane",
+          "b": "Marco",
+          "status": "done",
+          "winner": "Marco",
+          "firstPlayer": "Zane",
+          "aggregates": {
+            "Zane": 2.17,
+            "Marco": 4.67
+          },
+          "tieVote": false,
+          "steps": [
+            {
+              "stepId": "MATCH_INTRO",
+              "status": "done"
+            },
+            {
+              "stepId": "COIN_FLIP",
+              "status": "done"
+            },
+            {
+              "stepId": "ENTRY_P1",
+              "status": "done"
+            },
+            {
+              "stepId": "ENTRY_P2",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_SCORE:Martinez",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_SCORE:Jacob",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_SCORE:Eric",
+              "status": "done"
+            },
+            {
+              "stepId": "AGGREGATE",
+              "status": "done"
+            },
+            {
+              "stepId": "RESULT_NARRATION",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_LESSONS:Martinez",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_LESSONS:Jacob",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_LESSONS:Eric",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Zane",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Marco",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Fabio",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Luna",
+              "status": "done"
+            }
+          ]
+        },
+        {
+          "id": "R1M2",
+          "a": "Fabio",
+          "b": "Luna",
+          "status": "done",
+          "winner": "Luna",
+          "firstPlayer": "Fabio",
+          "aggregates": {
+            "Fabio": 5.5,
+            "Luna": 5.83
+          },
+          "tieVote": false,
+          "steps": [
+            {
+              "stepId": "MATCH_INTRO",
+              "status": "done"
+            },
+            {
+              "stepId": "COIN_FLIP",
+              "status": "done"
+            },
+            {
+              "stepId": "ENTRY_P1",
+              "status": "done"
+            },
+            {
+              "stepId": "ENTRY_P2",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_SCORE:Martinez",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_SCORE:Jacob",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_SCORE:Eric",
+              "status": "done"
+            },
+            {
+              "stepId": "AGGREGATE",
+              "status": "done"
+            },
+            {
+              "stepId": "RESULT_NARRATION",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_LESSONS:Martinez",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_LESSONS:Jacob",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_LESSONS:Eric",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Zane",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Marco",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Fabio",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Luna",
+              "status": "done"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "stipulation": "",
+      "matches": [
+        {
+          "id": "R2M1",
+          "a": "Marco",
+          "b": "Luna",
+          "status": "done",
+          "winner": "Marco",
+          "firstPlayer": "Luna",
+          "aggregates": {
+            "Marco": 7.83,
+            "Luna": 4.5
+          },
+          "tieVote": false,
+          "steps": [
+            {
+              "stepId": "MATCH_INTRO",
+              "status": "done"
+            },
+            {
+              "stepId": "COIN_FLIP",
+              "status": "done"
+            },
+            {
+              "stepId": "ENTRY_P1",
+              "status": "done"
+            },
+            {
+              "stepId": "ENTRY_P2",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_SCORE:Martinez",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_SCORE:Jacob",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_SCORE:Eric",
+              "status": "done"
+            },
+            {
+              "stepId": "AGGREGATE",
+              "status": "done"
+            },
+            {
+              "stepId": "RESULT_NARRATION",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_LESSONS:Martinez",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_LESSONS:Jacob",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_LESSONS:Eric",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Zane",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Marco",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Fabio",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Luna",
+              "status": "done"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "standings": [],
+  "standingsCoinFlips": []
+}

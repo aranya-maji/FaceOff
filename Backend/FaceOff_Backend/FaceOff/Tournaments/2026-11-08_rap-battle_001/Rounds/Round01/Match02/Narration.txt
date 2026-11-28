@@ -1,0 +1,5 @@
+[MATCH_INTRO]
+In the opening round of our Rap battle tournament, Fabio, known for his gritty street rhymes, faces off against Luna, a lyrical virtuoso with a smooth flow. This clash of styles promises a dynamic showdown under the neon lights of our stage.
+
+[RESULT_NARRATION]
+Luna emerges victorious in today’s rap battle, demonstrating superior lyrical prowess and stage presence that resonated strongly with the audience. With a score of 5.83 to Fabio’s 5.5, Luna secures the win and advances to the next round of our tournament. Stay tuned for more exciting matches!

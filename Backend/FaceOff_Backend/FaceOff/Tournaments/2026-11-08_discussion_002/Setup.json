@@ -1,0 +1,71 @@
+{
+  "id": "2026-11-08_discussion_002",
+  "createdAt": "2026-11-08T10:43:18.0543152+00:00",
+  "topic": "Discussion",
+  "topicDescription": "This is a discussion. Both players discuss the pros and cons. Judges decide based on good arguments. If no topic is provided in global stipulation, then the debate can be done on any topic.",
+  "maxWords": 200,
+  "hostName": "Biju",
+  "globalStipulation": "Topic: Democracy vs Dictatorship",
+  "formatText": "Knockout",
+  "aggregation": "average",
+  "scale": 10,
+  "judges": [
+    {
+      "name": "Eric",
+      "persona": "Simple living high thinking",
+      "taste": "Likes easy and simple phrases but with deep meanings"
+    },
+    {
+      "name": "Goji",
+      "persona": "Political activist and social media influencer",
+      "taste": "Likes phrases that are catchy and can be used as slogans. Also likes points that are socially relevant and can be used to create awareness"
+    },
+    {
+      "name": "Paris",
+      "persona": "Political persona",
+      "taste": "Likes sharp points and data specifics"
+    }
+  ],
+  "players": [
+    {
+      "name": "Elena",
+      "persona": "Sharp courtroom lawyer who builds airtight arguments and cross-examines every weak point",
+      "taste": "Precise logic, evidence, and dismantling the opponent\u0027s claims one by one",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ]
+    },
+    {
+      "name": "Hannah",
+      "persona": "Smooth career diplomat who stays polite, finds common ground and still wins the point",
+      "taste": "Balanced framing, careful wording, and persuasive compromise",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ]
+    },
+    {
+      "name": "Amara",
+      "persona": "Witty university debate champion who masters rhetoric, structure and timing",
+      "taste": "Clear structure, rhetorical devices, strong openings and memorable closers",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ]
+    },
+    {
+      "name": "Dmitri",
+      "persona": "Relentless investigative journalist who challenges every claim and demands proof",
+      "taste": "Hard questions, facts, and exposing contradictions",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ]
+    }
+  ],
+  "roundStipulations": {
+    "1": "",
+    "2": ""
+  }
+}

@@ -1,0 +1,5 @@
+[MATCH_INTRO]
+In Round 1 of the Discussion Tournament, Priya and Hannah face off, each aiming to showcase their debating prowess and persuasive skills on a topic to be revealed. This match promises sharp analysis and compelling arguments from both participants.
+
+[RESULT_NARRATION]
+The system has determined that Hannah is the winner of this round, despite the aggregated values being identical for both Hannah and Priya at 7.17. The tiebreaker vote was utilized to break the deadlock, confirming Hannah's victory in the discussion tournament match.

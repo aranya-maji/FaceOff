@@ -1,0 +1,58 @@
+{
+  "matchId": "R2M1",
+  "round": 2,
+  "firstPlayer": "Luna",
+  "labelMapping": {
+    "entry1": "Luna",
+    "entry2": "Marco"
+  },
+  "judges": [
+    {
+      "judge": "Martinez",
+      "scores": {
+        "Luna": {
+          "score": 5.5,
+          "reason": "Lacks modernity and originality, overly poetic and repetitive in style."
+        },
+        "Marco": {
+          "score": 6.5,
+          "reason": "Captures urban essence with vivid imagery, but needs poetic depth and alliteration."
+        }
+      }
+    },
+    {
+      "judge": "Jacob",
+      "scores": {
+        "Luna": {
+          "score": 5.5,
+          "reason": "Lacks the modern rap battle rhythm and punchlines, focusing too much on poetic imagery."
+        },
+        "Marco": {
+          "score": 8.5,
+          "reason": "Captures urban energy and uses strong imagery, aligns better with contemporary rap style."
+        }
+      }
+    },
+    {
+      "judge": "Eric",
+      "scores": {
+        "Luna": {
+          "score": 2.5,
+          "reason": "Lacks simplicity and clarity, too poetic and complex for a rap battle."
+        },
+        "Marco": {
+          "score": 8.5,
+          "reason": "Balanced depth and clarity, fits well within rap battle style."
+        }
+      }
+    }
+  ],
+  "aggregation": "average",
+  "aggregates": {
+    "Marco": 7.83,
+    "Luna": 4.5
+  },
+  "tie": false,
+  "tieVotes": [],
+  "winner": "Marco"
+}

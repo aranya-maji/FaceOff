@@ -1,0 +1,5 @@
+[MATCH_INTRO]
+In Round 2 of our Rap Battle tournament, Marco and Luna face off, trading bars in a lyrical showdown. Both competitors must adhere to the theme of overcoming personal challenges, delivering rhymes that resonate with strength and resilience.
+
+[RESULT_NARRATION]
+Ladies and gentlemen, the Rap battle between Marco and Luna has concluded. Based on the aggregated values, Marco emerges victorious with a score of 7.83, while Luna scores 4.5. Congratulations to Marco on your well-deserved win! Let's keep the energy going as we move forward with the tournament.

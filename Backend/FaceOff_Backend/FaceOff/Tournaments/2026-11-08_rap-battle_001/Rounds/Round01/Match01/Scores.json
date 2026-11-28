@@ -1,0 +1,58 @@
+{
+  "matchId": "R1M1",
+  "round": 1,
+  "firstPlayer": "Zane",
+  "labelMapping": {
+    "entry1": "Zane",
+    "entry2": "Marco"
+  },
+  "judges": [
+    {
+      "judge": "Martinez",
+      "scores": {
+        "Zane": {
+          "score": 2.5,
+          "reason": "Lacks depth and poetic flair, overly aggressive and repetitive."
+        },
+        "Marco": {
+          "score": 7.5,
+          "reason": "Rich in poetic depth and alliteration, but misses the mark on originality and modernity."
+        }
+      }
+    },
+    {
+      "judge": "Jacob",
+      "scores": {
+        "Zane": {
+          "score": 2.0,
+          "reason": "Lacks depth, overly aggressive and repetitive. Doesn\u0027t align with my taste."
+        },
+        "Marco": {
+          "score": 3.0,
+          "reason": "Too focused on antiquity, misses the modern edge. Not enough punch for my taste."
+        }
+      }
+    },
+    {
+      "judge": "Eric",
+      "scores": {
+        "Zane": {
+          "score": 2.0,
+          "reason": "Overly aggressive and lacks depth."
+        },
+        "Marco": {
+          "score": 3.5,
+          "reason": "Complex and deep, but misses the mark on simplicity."
+        }
+      }
+    }
+  ],
+  "aggregation": "average",
+  "aggregates": {
+    "Zane": 2.17,
+    "Marco": 4.67
+  },
+  "tie": false,
+  "tieVotes": [],
+  "winner": "Marco"
+}

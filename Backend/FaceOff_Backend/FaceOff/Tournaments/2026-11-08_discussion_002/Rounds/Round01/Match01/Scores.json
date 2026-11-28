@@ -1,0 +1,58 @@
+{
+  "matchId": "R1M1",
+  "round": 1,
+  "firstPlayer": "Elena",
+  "labelMapping": {
+    "entry1": "Hannah",
+    "entry2": "Elena"
+  },
+  "judges": [
+    {
+      "judge": "Eric",
+      "scores": {
+        "Hannah": {
+          "score": 7.5,
+          "reason": "Balanced arguments but lacks simplicity and depth."
+        },
+        "Elena": {
+          "score": 9.0,
+          "reason": "Clear, concise, and deep insights into both systems."
+        }
+      }
+    },
+    {
+      "judge": "Goji",
+      "scores": {
+        "Hannah": {
+          "score": 7.5,
+          "reason": "Offers a balanced view but lacks catchy phrases and slogans."
+        },
+        "Elena": {
+          "score": 8.5,
+          "reason": "Makes a compelling case with socially relevant points and catchy phrases."
+        }
+      }
+    },
+    {
+      "judge": "Paris",
+      "scores": {
+        "Hannah": {
+          "score": 7.5,
+          "reason": "Offers a balanced view but lacks specific examples and data to support claims."
+        },
+        "Elena": {
+          "score": 7.5,
+          "reason": "Provides a nuanced argument with clear contrasts but could benefit from more concrete evidence."
+        }
+      }
+    }
+  ],
+  "aggregation": "average",
+  "aggregates": {
+    "Elena": 8.33,
+    "Hannah": 7.5
+  },
+  "tie": false,
+  "tieVotes": [],
+  "winner": "Elena"
+}

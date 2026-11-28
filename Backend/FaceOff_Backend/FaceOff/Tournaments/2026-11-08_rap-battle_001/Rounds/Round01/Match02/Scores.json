@@ -1,0 +1,58 @@
+{
+  "matchId": "R1M2",
+  "round": 1,
+  "firstPlayer": "Fabio",
+  "labelMapping": {
+    "entry1": "Fabio",
+    "entry2": "Luna"
+  },
+  "judges": [
+    {
+      "judge": "Martinez",
+      "scores": {
+        "Fabio": {
+          "score": 6.5,
+          "reason": "Lacks poetic depth and alliteration, focusing more on direct comparison and less on imagery."
+        },
+        "Luna": {
+          "score": 7.5,
+          "reason": "Captures poetic depth and alliteration, but struggles with originality and modernity."
+        }
+      }
+    },
+    {
+      "judge": "Jacob",
+      "scores": {
+        "Fabio": {
+          "score": 3.5,
+          "reason": "Lacks modern edge, overly reliant on literary references."
+        },
+        "Luna": {
+          "score": 4.0,
+          "reason": "Captivating imagery, but lacks the punch and rhythm for a rap battle."
+        }
+      }
+    },
+    {
+      "judge": "Eric",
+      "scores": {
+        "Fabio": {
+          "score": 6.5,
+          "reason": "Complex and deep, but overly literary and less accessible to a general audience."
+        },
+        "Luna": {
+          "score": 6.0,
+          "reason": "Visually poetic and evocative, but lacks the punch and clarity for a rap battle."
+        }
+      }
+    }
+  ],
+  "aggregation": "average",
+  "aggregates": {
+    "Fabio": 5.5,
+    "Luna": 5.83
+  },
+  "tie": false,
+  "tieVotes": [],
+  "winner": "Luna"
+}

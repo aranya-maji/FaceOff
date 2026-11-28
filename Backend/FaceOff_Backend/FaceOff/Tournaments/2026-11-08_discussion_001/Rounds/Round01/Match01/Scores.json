@@ -1,0 +1,58 @@
+{
+  "matchId": "R1M1",
+  "round": 1,
+  "firstPlayer": "Elena",
+  "labelMapping": {
+    "entry1": "Omar",
+    "entry2": "Elena"
+  },
+  "judges": [
+    {
+      "judge": "Goji",
+      "scores": {
+        "Omar": {
+          "score": 7.5,
+          "reason": "Balanced view but lacks catchy phrases and social relevance."
+        },
+        "Elena": {
+          "score": 8.5,
+          "reason": "Well-structured arguments with clear pros and cons, but could use more catchy phrases."
+        }
+      }
+    },
+    {
+      "judge": "Paris",
+      "scores": {
+        "Omar": {
+          "score": 7.5,
+          "reason": "Balanced but lacks specific data on resource misallocation and bureaucratic costs."
+        },
+        "Elena": {
+          "score": 8.5,
+          "reason": "Provides detailed pros and cons, including economic impacts and behavioral changes, but could use more specific data."
+        }
+      }
+    },
+    {
+      "judge": "Eric",
+      "scores": {
+        "Omar": {
+          "score": 7.5,
+          "reason": "Balanced view but lacks depth in economic impacts."
+        },
+        "Elena": {
+          "score": 7.0,
+          "reason": "Clear pros and cons but overstates economic strain."
+        }
+      }
+    }
+  ],
+  "aggregation": "average",
+  "aggregates": {
+    "Omar": 7.5,
+    "Elena": 8.0
+  },
+  "tie": false,
+  "tieVotes": [],
+  "winner": "Elena"
+}

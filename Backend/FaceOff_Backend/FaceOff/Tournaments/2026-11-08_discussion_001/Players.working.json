@@ -1,0 +1,287 @@
+{
+  "players": [
+    {
+      "name": "Elena",
+      "persona": "Sharp courtroom lawyer who builds airtight arguments and cross-examines every weak point",
+      "taste": "Precise logic, evidence, and dismantling the opponent\u0027s claims one by one",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ],
+      "topicStats": {
+        "Discussion": [
+          {
+            "tournamentId": "2026-11-08_discussion_001",
+            "round": 1,
+            "matchId": "R1M1",
+            "opponent": "Omar",
+            "score": 8.0,
+            "won": true
+          },
+          {
+            "tournamentId": "2026-11-08_discussion_001",
+            "round": 2,
+            "matchId": "R2M1",
+            "opponent": "Hannah",
+            "score": 7.33,
+            "won": true
+          }
+        ]
+      },
+      "lessonNotes": {
+        "Discussion": {
+          "general": [
+            "Incorporate catchy phrases and socially impactful language to engage the audience and emphasize the human aspect of the argument.",
+            "Provide specific data and detailed analysis of economic implications and fiscal prudence to strengthen the argument\u0027s credibility.",
+            "Ensure arguments are well-structured with clear pros and cons. Include specific data and catchy phrases to enhance impact.",
+            "Incorporate specific economic data and analysis to bolster argument credibility.",
+            "Use catchy phrases and socially impactful language to engage the audience."
+          ],
+          "judgeSpecific": {
+            "Goji": [],
+            "Paris": [],
+            "Eric": []
+          }
+        }
+      }
+    },
+    {
+      "name": "Victor",
+      "persona": "Veteran historian who answers every question with lessons from the past",
+      "taste": "Historical parallels, context, and calm authority",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ],
+      "topicStats": {},
+      "lessonNotes": {}
+    },
+    {
+      "name": "Priya",
+      "persona": "Policy economist who argues with numbers, costs and trade-offs",
+      "taste": "Data, practical consequences, and clear cause and effect",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ],
+      "topicStats": {
+        "Discussion": [
+          {
+            "tournamentId": "2026-11-08_discussion_001",
+            "round": 1,
+            "matchId": "R1M2",
+            "opponent": "Hannah",
+            "score": 7.17,
+            "won": false
+          }
+        ]
+      },
+      "lessonNotes": {
+        "Discussion": {
+          "general": [
+            "\u003Clesson\u003E Incorporate social and behavioral impacts alongside economic data for a more holistic argument.",
+            "Ensure arguments are well-structured with clear pros and cons. Include specific data and economic impacts to strengthen arguments.",
+            "Incorporate specific economic data and analysis to bolster arguments."
+          ],
+          "judgeSpecific": {
+            "Goji": [],
+            "Paris": [],
+            "Eric": []
+          }
+        }
+      }
+    },
+    {
+      "name": "Omar",
+      "persona": "Passionate community organizer who speaks from the heart about real people",
+      "taste": "Human stories, moral appeals, and rousing closing lines",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ],
+      "topicStats": {
+        "Discussion": [
+          {
+            "tournamentId": "2026-11-08_discussion_001",
+            "round": 1,
+            "matchId": "R1M1",
+            "opponent": "Elena",
+            "score": 7.5,
+            "won": false
+          }
+        ]
+      },
+      "lessonNotes": {
+        "Discussion": {
+          "general": [
+            "Address potential drawbacks more thoroughly to show comprehensive understanding.",
+            "Incorporate catchy phrases and emotional appeals to engage the audience.",
+            "Incorporate vivid human stories to illustrate the impact of UBI on individuals and communities",
+            "Use specific data to quantify the economic benefits and risks of UBI",
+            "Address potential behavioral changes and their economic implications more thoroughly",
+            "Provide specific data and examples to strengthen economic arguments.",
+            "Incorporate more catchy phrases and emotional appeals to engage the audience.",
+            "Provide specific economic data and analysis to support arguments."
+          ],
+          "judgeSpecific": {
+            "Goji": [],
+            "Paris": [],
+            "Eric": []
+          }
+        }
+      }
+    },
+    {
+      "name": "Hannah",
+      "persona": "Smooth career diplomat who stays polite, finds common ground and still wins the point",
+      "taste": "Balanced framing, careful wording, and persuasive compromise",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ],
+      "topicStats": {
+        "Discussion": [
+          {
+            "tournamentId": "2026-11-08_discussion_001",
+            "round": 1,
+            "matchId": "R1M2",
+            "opponent": "Priya",
+            "score": 7.17,
+            "won": true
+          },
+          {
+            "tournamentId": "2026-11-08_discussion_001",
+            "round": 2,
+            "matchId": "R2M1",
+            "opponent": "Elena",
+            "score": 7.17,
+            "won": false
+          }
+        ]
+      },
+      "lessonNotes": {
+        "Discussion": {
+          "general": [
+            "Incorporate specific economic data to substantiate arguments and enhance persuasiveness.",
+            "Ensure arguments are well-structured with clear pros and cons. Include specific data and catchy phrases to enhance persuasiveness.",
+            "Incorporate specific economic data and examples to bolster arguments and address judge concerns."
+          ],
+          "judgeSpecific": {
+            "Goji": [],
+            "Paris": [],
+            "Eric": []
+          }
+        }
+      }
+    },
+    {
+      "name": "Dmitri",
+      "persona": "Relentless investigative journalist who challenges every claim and demands proof",
+      "taste": "Hard questions, facts, and exposing contradictions",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ],
+      "topicStats": {},
+      "lessonNotes": {}
+    },
+    {
+      "name": "Amara",
+      "persona": "Witty university debate champion who masters rhetoric, structure and timing",
+      "taste": "Clear structure, rhetorical devices, strong openings and memorable closers",
+      "strongTopics": [
+        "Debate",
+        "Politics"
+      ],
+      "topicStats": {},
+      "lessonNotes": {}
+    },
+    {
+      "name": "Nova",
+      "persona": "Futuristic street poet who mixes sci-fi imagery with hard-hitting street slang",
+      "taste": "Loves bold metaphors, tech and space themes, and punchy wordplay",
+      "strongTopics": [
+        "Rap battle",
+        "Short story"
+      ],
+      "topicStats": {},
+      "lessonNotes": {}
+    },
+    {
+      "name": "Blaze",
+      "persona": "Cocky freestyle veteran who thrives on trash talk and quick comebacks",
+      "taste": "Fast flow, wordplay and confident punchlines",
+      "strongTopics": [
+        "Rap battle",
+        "Debate"
+      ],
+      "topicStats": {},
+      "lessonNotes": {}
+    },
+    {
+      "name": "Sage",
+      "persona": "Calm philosopher who argues with logic and historical examples",
+      "taste": "Structured reasoning, evidence and a strong closing line",
+      "strongTopics": [
+        "Debate",
+        "Short story"
+      ],
+      "topicStats": {},
+      "lessonNotes": {}
+    },
+    {
+      "name": "Rico",
+      "persona": "Street food chef from Mumbai who cooks bold and spicy dishes",
+      "taste": "Strong spices, comfort food and creative twists on classics",
+      "strongTopics": [
+        "Cooking recipe",
+        "Rap battle"
+      ],
+      "topicStats": {},
+      "lessonNotes": {}
+    },
+    {
+      "name": "Luna",
+      "persona": "Dreamy storyteller who writes soft, emotional and imaginative pieces",
+      "taste": "Vivid imagery, emotion, and endings with a twist",
+      "strongTopics": [
+        "Short story",
+        "Poems"
+      ],
+      "topicStats": {},
+      "lessonNotes": {}
+    },
+    {
+      "name": "Zane",
+      "persona": "Sharp-tongued comedian who turns every topic into a joke",
+      "taste": "Humor, sarcasm, surprising punchlines and crowd-pleasing lines",
+      "strongTopics": [
+        "Debate",
+        "Rap battle"
+      ],
+      "topicStats": {},
+      "lessonNotes": {}
+    },
+    {
+      "name": "Marco",
+      "persona": "Classic poem writer",
+      "taste": "Classical literature is the strong point",
+      "strongTopics": [
+        "Rap Battle",
+        "Poems"
+      ],
+      "topicStats": {},
+      "lessonNotes": {}
+    },
+    {
+      "name": "Fabio",
+      "persona": "Italian literature",
+      "taste": "Classic and also contemporary writings",
+      "strongTopics": [
+        "Rap Battle"
+      ],
+      "topicStats": {},
+      "lessonNotes": {}
+    }
+  ]
+}

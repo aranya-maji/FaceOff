@@ -1,0 +1,5 @@
+[MATCH_INTRO]
+In Round 1, Amara and Dmitri face off in a heated debate on "Democracy vs Dictatorship," exploring the merits and drawbacks of each system in governance. Prepare for an insightful clash of ideologies as they vie for victory in the Discussion tournament.
+
+[RESULT_NARRATION]
+The code has determined that Dmitri is the winner of this round with an aggregated value of 9.07, surpassing Amara's score of 7.83. Dmitri advances to the next stage of the tournament. Thank you, Dmitri and Amara, for your participation and insightful discussion.

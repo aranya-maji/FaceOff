@@ -1,0 +1,259 @@
+{
+  "structure": "knockout",
+  "summary": "Players compete in a single-elimination format where losers are eliminated until two finalists remain.",
+  "status": "Completed",
+  "champion": "Dmitri",
+  "rounds": [
+    {
+      "round": 1,
+      "stipulation": "",
+      "matches": [
+        {
+          "id": "R1M1",
+          "a": "Elena",
+          "b": "Hannah",
+          "status": "done",
+          "winner": "Elena",
+          "firstPlayer": "Elena",
+          "aggregates": {
+            "Elena": 8.33,
+            "Hannah": 7.5
+          },
+          "tieVote": false,
+          "steps": [
+            {
+              "stepId": "MATCH_INTRO",
+              "status": "done"
+            },
+            {
+              "stepId": "COIN_FLIP",
+              "status": "done"
+            },
+            {
+              "stepId": "ENTRY_P1",
+              "status": "done"
+            },
+            {
+              "stepId": "ENTRY_P2",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_SCORE:Eric",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_SCORE:Goji",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_SCORE:Paris",
+              "status": "done"
+            },
+            {
+              "stepId": "AGGREGATE",
+              "status": "done"
+            },
+            {
+              "stepId": "RESULT_NARRATION",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_LESSONS:Eric",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_LESSONS:Goji",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_LESSONS:Paris",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Elena",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Hannah",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Amara",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Dmitri",
+              "status": "done"
+            }
+          ]
+        },
+        {
+          "id": "R1M2",
+          "a": "Amara",
+          "b": "Dmitri",
+          "status": "done",
+          "winner": "Dmitri",
+          "firstPlayer": "Amara",
+          "aggregates": {
+            "Amara": 7.83,
+            "Dmitri": 9.07
+          },
+          "tieVote": false,
+          "steps": [
+            {
+              "stepId": "MATCH_INTRO",
+              "status": "done"
+            },
+            {
+              "stepId": "COIN_FLIP",
+              "status": "done"
+            },
+            {
+              "stepId": "ENTRY_P1",
+              "status": "done"
+            },
+            {
+              "stepId": "ENTRY_P2",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_SCORE:Eric",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_SCORE:Goji",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_SCORE:Paris",
+              "status": "done"
+            },
+            {
+              "stepId": "AGGREGATE",
+              "status": "done"
+            },
+            {
+              "stepId": "RESULT_NARRATION",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_LESSONS:Eric",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_LESSONS:Goji",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_LESSONS:Paris",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Elena",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Hannah",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Amara",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Dmitri",
+              "status": "done"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "stipulation": "",
+      "matches": [
+        {
+          "id": "R2M1",
+          "a": "Elena",
+          "b": "Dmitri",
+          "status": "done",
+          "winner": "Dmitri",
+          "firstPlayer": "Elena",
+          "aggregates": {
+            "Elena": 8.33,
+            "Dmitri": 8.6
+          },
+          "tieVote": false,
+          "steps": [
+            {
+              "stepId": "MATCH_INTRO",
+              "status": "done"
+            },
+            {
+              "stepId": "COIN_FLIP",
+              "status": "done"
+            },
+            {
+              "stepId": "ENTRY_P1",
+              "status": "done"
+            },
+            {
+              "stepId": "ENTRY_P2",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_SCORE:Eric",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_SCORE:Goji",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_SCORE:Paris",
+              "status": "done"
+            },
+            {
+              "stepId": "AGGREGATE",
+              "status": "done"
+            },
+            {
+              "stepId": "RESULT_NARRATION",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_LESSONS:Eric",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_LESSONS:Goji",
+              "status": "done"
+            },
+            {
+              "stepId": "JUDGE_LESSONS:Paris",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Elena",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Hannah",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Amara",
+              "status": "done"
+            },
+            {
+              "stepId": "PLAYER_LESSONS:Dmitri",
+              "status": "done"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "standings": [],
+  "standingsCoinFlips": []
+}

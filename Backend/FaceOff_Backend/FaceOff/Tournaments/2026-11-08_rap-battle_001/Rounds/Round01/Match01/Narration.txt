@@ -1,0 +1,5 @@
+[MATCH_INTRO]
+"Ladies and gentlemen, welcome to round one of our rap battle tournament! Today, Zane and Marco face off, each aiming to claim victory with their quick wit and lyrical prowess. Who will rise above in this electrifying showdown? Find out now!"
+
+[RESULT_NARRATION]
+Ladies and gentlemen, after a fierce exchange, the judges have spoken! Marco emerges victorious with a score of 4.67, leaving Zane with 2.17. Marco, you've secured your place in the next round of our Rap Battle Tournament. Congratulations on your well-deserved win!
